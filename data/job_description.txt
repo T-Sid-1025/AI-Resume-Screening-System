@@ -1,0 +1,9 @@
+We are hiring a Data Scientist.
+
+Requirements:
+- Python
+- Machine Learning
+- Pandas, NumPy
+- SQL
+- Data Visualization
+- 2+ years experience
